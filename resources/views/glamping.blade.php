@@ -8,8 +8,8 @@
     <style>
         /* ── Header fix: always visible on glamping page ── */
         /* No backdrop-filter here: it creates a new containing block for
-           position:fixed descendants (like #search-popup in the header),
-           breaking the full-screen search popup on this page. */
+               position:fixed descendants (like #search-popup in the header),
+               breaking the full-screen search popup on this page. */
         .header {
             background-color: rgba(15, 25, 50, 0.88) !important;
         }
@@ -737,20 +737,25 @@
                 <div class="col-lg-7">
                     <div class="row g-3">
                         <div class="col-6">
-                           <img src="{{ asset('img/glamping/hot-water.jpg') }}" alt="Chairs in tent" class="img-glamping">
+                            <img src="{{ asset('img/glamping/hot-water.jpg') }}" alt="Chairs in tent"
+                                class="img-glamping">
                         </div>
                         <div class="col-6">
-                            <img src="{{ asset('img/glamping/chairs-01.jpg') }}" alt="REI Flex Lite Boss Chair" class="img-glamping">
+                            <img src="{{ asset('img/glamping/chairs-01.jpg') }}" alt="REI Flex Lite Boss Chair"
+                                class="img-glamping">
                         </div>
                         <div class="col-6">
-                            <img src="{{ asset('img/glamping/charis-02.jpg') }}" alt="Couple chair for honeymoon" class="img-glamping">
+                            <img src="{{ asset('img/glamping/charis-02.jpg') }}" alt="Couple chair for honeymoon"
+                                class="img-glamping">
                         </div>
                         <div class="col-6">
-                            <img src="{{ asset('img/glamping/chairs-03.jpg') }}" alt="Couple chair for honeymoon" class="img-glamping">
+                            <img src="{{ asset('img/glamping/chairs-03.jpg') }}" alt="Couple chair for honeymoon"
+                                class="img-glamping">
                         </div>
                         <div class="col-12">
-                            <img src="{{ asset('img/glamping/chairs-04.jpg') }}" alt="Couple chair for honeymoon" class="img-glamping">
-                            
+                            <img src="{{ asset('img/glamping/chairs-04.jpg') }}" alt="Couple chair for honeymoon"
+                                class="img-glamping">
+
                         </div>
                     </div>
                 </div>
@@ -826,7 +831,7 @@
                     </p>
                     <div class="row g-3 mt-4">
                         <div class="col-6">
-                           <img src="{{ asset('img/glamping/almacen-01.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
+                            <img src="{{ asset('img/glamping/almacen-01.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
                                 class="img-fluid">
                         </div>
                         <div class="col-6">
@@ -865,16 +870,20 @@
                 <div class="col-lg-7">
                     <div class="row g-3">
                         <div class="col-6">
-                            <div class="img-placeholder img-placeholder-tall">[ Table set in dining tent ]</div>
+                            <img src="{{ asset('img/glamping/gatering-01.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
+                                class="img-fluid">
                         </div>
                         <div class="col-6">
-                            <div class="img-placeholder img-placeholder-tall">[ Corelle tableware detail ]</div>
+                            <img src="{{ asset('img/glamping/gatering-02.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
+                                class="img-fluid">
                         </div>
                         <div class="col-6">
-                            <div class="img-placeholder">[ Gourmet main course ]</div>
+                            <img src="{{ asset('img/glamping/gatering-03.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
+                                class="img-fluid">
                         </div>
                         <div class="col-6">
-                            <div class="img-placeholder">[ Andean dessert ]</div>
+                            <img src="{{ asset('img/glamping/gatering-04.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
+                                class="img-fluid">
                         </div>
                     </div>
                 </div>
@@ -893,10 +902,12 @@
                     <hr class="glamp-divider">
                     <div class="row g-3">
                         <div class="col-6">
-                            <div class="img-placeholder img-placeholder-tall">[ Variety of trail snacks ]</div>
+                            <img src="{{ asset('img/glamping/snack-01.jpg') }}" alt="Delicious trail snacks"
+                                class="img-fluid">
                         </div>
                         <div class="col-6">
-                            <div class="img-placeholder img-placeholder-tall">[ Pachatusantrek snack bags ]</div>
+                            <img src="{{ asset('img/glamping/snack-02.jpg') }}" alt="Delicious trail snacks"
+                                class="img-fluid">
                         </div>
                     </div>
                 </div>
@@ -908,14 +919,14 @@
                         activities, <strong>Katadyn</strong>. These gravity filters are fast and eliminate all
                         possible contamination of the liquid element. Our hydration is assured.
                     </p>
-                    <div class="row g-3 mt-3">
+                    {{--  <div class="row g-3 mt-3">
                         <div class="col-6">
                             <div class="img-placeholder img-placeholder-tall">[ Katadyn gravity filter ]</div>
                         </div>
                         <div class="col-6">
                             <div class="img-placeholder img-placeholder-tall">[ Water filtration in the field ]</div>
                         </div>
-                    </div>
+                    </div> --}}
                 </div>
             </div>
         </div>
@@ -994,7 +1005,7 @@
             </div>
 
             {{-- Security images --}}
-            <div class="row g-3 mt-5">
+            {{-- <div class="row g-3 mt-5">
                 <div class="col-md-4">
                     <div class="img-placeholder">[ Guide with group at Machu Picchu ]</div>
                 </div>
@@ -1004,7 +1015,7 @@
                 <div class="col-md-4">
                     <div class="img-placeholder">[ Iridium Xtreme satellite phone ]</div>
                 </div>
-            </div>
+            </div> --}}
         </div>
     </section>
 
@@ -1120,7 +1131,7 @@
                 <div class="col-sm-6 col-lg-4">
                     <div class="staff-card">
                         <div class="staff-img-wrap">
-                            <span>[ Chef — photo ]</span>
+                            <img src="{{ asset('img/glamping/Cocina-03.jpg') }}" class="img-fluid">
                         </div>
                         <div class="p-3 text-center">
                             <p class="glamp-sub-title mb-0">Chef</p>
@@ -1131,7 +1142,7 @@
                 <div class="col-sm-6 col-lg-4">
                     <div class="staff-card">
                         <div class="staff-img-wrap">
-                            <span>[ Waiter — photo ]</span>
+                            <img src="{{ asset('img/glamping/equipo-de-campamento-pachatusantrek.webp') }}" class="img-fluid">
                         </div>
                         <div class="p-3 text-center">
                             <p class="glamp-sub-title mb-0">Waiter</p>
@@ -1142,7 +1153,7 @@
                 <div class="col-sm-6 col-lg-4">
                     <div class="staff-card">
                         <div class="staff-img-wrap">
-                            <span>[ Porters / Field Assistants — photo ]</span>
+                            <img src="{{ asset('img/staff/about-us-pachatusan.jpg') }}" class="img-fluid">
                         </div>
                         <div class="p-3 text-center">
                             <p class="glamp-sub-title mb-0">Porters &amp; Field Assistants</p>

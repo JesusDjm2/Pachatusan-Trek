@@ -40,17 +40,14 @@
                 </div>
             </div>
         </div>
-
         <div id="separador"></div>
-
-        <div class="container">
+        <div class="container pt-5">
             <div class="row">
                 <div class="col-12 text-center mb-4">
-                    <h2>Tours en {{ $pais->nombre }}</h2>
+                    <h2>Viajes en {{ $pais->nombre }}</h2>
                     <p>Descubre todas nuestras experiencias disponibles en este destino</p>
                 </div>
             </div>
-
             <div class="row">
                 @foreach ($pais->estours as $tour)
                     {{-- Cambiado de tours a estours --}}

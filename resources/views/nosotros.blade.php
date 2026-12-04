@@ -472,6 +472,45 @@
             </div>
             <div class="team-member">
                 <div class="team-photo m-auto">
+                    <img src="{{ asset('img/staff/GINA-ZANABRIA.jpg') }}" alt="Gina Belén Zanabria">
+                </div>
+                <div class="team-info p-3">
+                    <h3 class="team-name">Gina Belén Zanabria</h3>
+                    <p class="team-position">Asistente contable</p>
+                    <p class="team-description">
+                        Nací en Cusco y crecí en Puerto Maldonado. Estudié Contabilidad en la Universidad Andina del
+                        Cusco y actualmente estudio inglés. Me gusta mantenerme actualizada en temas relacionados con
+                        mi profesión y considero el aprendizaje continuo una parte importante de mi desarrollo
+                        personal y profesional.<br>
+
+                        Disfruto viajar, conocer nuevas culturas, escuchar música y cantar. He visitado varios países
+                        y recorrido gran parte del Perú, experiencias que me han permitido ampliar mis perspectivas y
+                        valorar la diversidad de cada lugar.<br>
+
+                        Además, siento un profundo respeto y cariño por los animales, así como por el cuidado y
+                        conservación del medio ambiente.
+                    </p>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo m-auto">
+                    <img src="{{ asset('img/staff/Foto-Nina.jpeg') }}" alt="Nina Pozo">
+                </div>
+                <div class="team-info p-3">
+                    <h3 class="team-name">Nina Pozo</h3>
+                    <p class="team-position">Operaciones</p>
+                    <p class="team-description">
+                        Soy Nina, nací en Cusco y soy técnica en computación e informática. Me considero una persona
+                        curiosa y creativa; me apasiona la naturaleza y uno de mis sueños es estudiar entomología.<br>
+
+                        Disfruto de hacer teatro, baile, viajar y vivir nuevas experiencias y descubrir nuevos
+                        hobbies. Me considero alguien alegre, sociable, cambiante y siempre dispuesta a aprender
+                        cosas nuevas.
+                    </p>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo m-auto">
                     <img src="{{ asset('img/staff/Martha.jpg') }}" alt="Martha Orozco Castro">
                 </div>
                 <div class="team-info p-3">

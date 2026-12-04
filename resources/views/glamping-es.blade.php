@@ -753,16 +753,20 @@
             <div class="col-lg-7">
                 <div class="row g-3">
                     <div class="col-6">
-                        <div class="img-placeholder img-placeholder-tall">[ Mesa servida en carpa comedor ]</div>
+                        <img src="{{ asset('img/glamping/gatering-01.jpg') }}" alt="Mesa servida en carpa comedor"
+                             class="img-fluid">
                     </div>
                     <div class="col-6">
-                        <div class="img-placeholder img-placeholder-tall">[ Detalle vajilla Corelle ]</div>
+                        <img src="{{ asset('img/glamping/gatering-02.jpg') }}" alt="Detalle vajilla Corelle"
+                             class="img-fluid">
                     </div>
                     <div class="col-6">
-                        <div class="img-placeholder">[ Plato principal gourmet ]</div>
+                        <img src="{{ asset('img/glamping/gatering-03.jpg') }}" alt="Plato principal gourmet"
+                             class="img-fluid">
                     </div>
                     <div class="col-6">
-                        <div class="img-placeholder">[ Postre andino ]</div>
+                        <img src="{{ asset('img/glamping/gatering-04.jpg') }}" alt="Postre andino"
+                             class="img-fluid">
                     </div>
                 </div>
             </div>
@@ -781,10 +785,12 @@
                 <hr class="glamp-divider">
                 <div class="row g-3">
                     <div class="col-6">
-                        <div class="img-placeholder img-placeholder-tall">[ Variedad de snacks en tazones ]</div>
+                        <img src="{{ asset('img/glamping/snack-01.jpg') }}" alt="Deliciosos snacks para la caminata"
+                             class="img-fluid">
                     </div>
                     <div class="col-6">
-                        <div class="img-placeholder img-placeholder-tall">[ Bolsas de snacks Pachatusantrek ]</div>
+                        <img src="{{ asset('img/glamping/snack-02.jpg') }}" alt="Deliciosos snacks para la caminata"
+                             class="img-fluid">
                     </div>
                 </div>
             </div>
@@ -796,14 +802,14 @@
                     actividades al aire libre, <strong>Katadyn</strong>. Estos filtros por gravedad son rápidos
                     y eliminan toda posible contaminación del líquido elemento. Nuestra hidratación está asegurada.
                 </p>
-                <div class="row g-3 mt-3">
+                {{--  <div class="row g-3 mt-3">
                     <div class="col-6">
                         <div class="img-placeholder img-placeholder-tall">[ Filtro por gravedad Katadyn ]</div>
                     </div>
                     <div class="col-6">
                         <div class="img-placeholder img-placeholder-tall">[ Filtración de agua en campo ]</div>
                     </div>
-                </div>
+                </div> --}}
             </div>
         </div>
     </div>
@@ -883,7 +889,7 @@
         </div>
 
         {{-- Imágenes de seguridad --}}
-        <div class="row g-3 mt-5">
+        {{-- <div class="row g-3 mt-5">
             <div class="col-md-4">
                 <div class="img-placeholder">[ Guía con el grupo en Machu Picchu ]</div>
             </div>
@@ -893,7 +899,7 @@
             <div class="col-md-4">
                 <div class="img-placeholder">[ Teléfono satelital Iridium Xtreme ]</div>
             </div>
-        </div>
+        </div> --}}
     </div>
 </section>
 
@@ -1009,7 +1015,7 @@
             <div class="col-sm-6 col-lg-4">
                 <div class="staff-card">
                     <div class="staff-img-wrap">
-                        <span>[ Chef — foto ]</span>
+                        <img src="{{ asset('img/glamping/Cocina-03.jpg') }}" class="img-fluid">
                     </div>
                     <div class="p-3 text-center">
                         <p class="glamp-sub-title mb-0">Chef</p>
@@ -1020,7 +1026,7 @@
             <div class="col-sm-6 col-lg-4">
                 <div class="staff-card">
                     <div class="staff-img-wrap">
-                        <span>[ Mozo — foto ]</span>
+                        <img src="{{ asset('img/glamping/equipo-de-campamento-pachatusantrek.webp') }}" class="img-fluid">
                     </div>
                     <div class="p-3 text-center">
                         <p class="glamp-sub-title mb-0">Mozo</p>
@@ -1031,7 +1037,7 @@
             <div class="col-sm-6 col-lg-4">
                 <div class="staff-card">
                     <div class="staff-img-wrap">
-                        <span>[ Porteadores / Asistentes en Campo — foto ]</span>
+                        <img src="{{ asset('img/staff/about-us-pachatusan.jpg') }}" class="img-fluid">
                     </div>
                     <div class="p-3 text-center">
                         <p class="glamp-sub-title mb-0">Porteadores &amp; Asistentes en Campo</p>

@@ -88,7 +88,7 @@
                                     internationally acclaimed</a></li>
                             <li><i class="fa fa-caret-right"></i> <a href="#caracteristicas">Characteristics of the
                                     Peruvian gastronomy that make it famous</a></li>
-                            <li><i class="fa fa-caret-right"></i> <a href="#bebidas">Las bebidas del Perú</a></li>
+                            <li><i class="fa fa-caret-right"></i> <a href="#bebidas">Las bebidas del Peru</a></li>
                         </ul>
                         <div class="text-center">
                             <button class="boton-info"><a href="#openModal">Ask for information</a></button>
@@ -478,7 +478,7 @@
                         the best restaurant or a small street stall.
                     </p>
                     <div id="bebidas" style="padding-top:70px">
-                        <h2>The drinks of Perú</h2>
+                        <h2>The drinks of Peru</h2>
                     </div>
                     <p>Thanks to the quantity and variety of fruits that are produced in Peru, it is truly enviable. The
                         innovation of specialists has led to exotic combinations that make it impossible to know exactly

@@ -174,7 +174,7 @@
                         and unforgettable experience.
                     </p>
                     <img src="{{ asset('img/blog/Como-viajar-a-Peru-Andean-Exclusive.webp') }}" width="100%"
-                        alt="Recomendaciones para viajar a Perú" loading="lazy">
+                        alt="Recomendaciones para viajar a Peru" loading="lazy">
                     <br><br>
                     <div id="informacionBasica" style="padding-top:70px">
                         <h2>Documentation necessary to travel to Peru</h2>
@@ -214,7 +214,7 @@
                         main language within the territory at the national level.
                     </p>
                     <img src="{{ asset('img/blog/mapa-de-principales-lenguas-en-Peru.webp') }}" width="100%"
-                        alt="Lenguas más habladas en Perú" loading="lazy">
+                        alt="Lenguas más habladas en Peru" loading="lazy">
                     <i>Most spoken languages in Peru</i> <br> <br>
 
                     <div id="moneda" style="padding-top:70px">

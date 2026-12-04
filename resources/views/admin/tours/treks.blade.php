@@ -2,7 +2,7 @@
 @section('contenido')
     <section class="banner-treks">
         <div class="banner-content container">
-            <h1>Treks in Perú </h1>
+            <h1>Treks in Peru </h1>
             <h5>
                 Trek the Inca Trail but also trail on less travelled but equally impressive alternative treks & trek to
                 places like Choquequirao, a stunning Incan complex as important as Machu Picchu, or trek through the mountains

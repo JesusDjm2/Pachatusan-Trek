@@ -2,7 +2,7 @@
 @section('contenido')
     <section class="banner-expeditions">
         <div class="banner-content container">
-            <h1>Expeditions in Perú </h1>
+            <h1>Expeditions in Peru </h1>
             <h5>Journey less travelled routes in the Southern Andes, see and experience places rarely visited. Your
                 expedition is accompanied by Muleteers, Cooks, Tentmen and guides. These become an integral part of your
                 crew and you bond over the expedition becoming a team and developing friendships that will endure.</h5>

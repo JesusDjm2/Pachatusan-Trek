@@ -94,7 +94,7 @@
                          This town is known for being one of the oldest human settlements in America that has been inhabited. Just by wandering through the streets of this town, a traveler can go back in time in a special way.
                      </p>
                     <img src="{{ asset('img/blog/OLLANTAYTAMBO.webp') }}" width="100%"
-                        alt="Recomendaciones para viajar a Perú" loading="lazy">
+                        alt="Recomendaciones para viajar a Peru" loading="lazy">
                     <i>Ollantaytambo platforms</i>
                     <br><br>
                     <div id="construction" style="padding-top:70px">
@@ -126,7 +126,7 @@
                         which allowed to grow products from different altitudinal zones.
                     </p>
                     <img src="{{ asset('img/blog/templo-del-sol-ollantaytambo.webp') }}" width="100%"
-                        alt="Lenguas más habladas en Perú" loading="lazy">
+                        alt="Lenguas más habladas en Peru" loading="lazy">
                     <i>Templo del Sol</i> <br> <br>
 
                     <div id="curiosities" style="padding-top:70px">
@@ -185,8 +185,8 @@
                     <ul>
                         <li><a href="{{ route('cusco-5-days') }}"><strong>Cusco 5 days</strong></a> </li>
                         <li><a href="{{ route('cusco-6-days') }}"><strong>Cusco 6 days</strong></a> </li>
-                        <li><a href="{{ route('peru-6-days') }}"><strong>Perú 6 days</strong></a> </li>
-                        <li><a href="{{ route('peru-8-days') }}"><strong>Perú 8 days</strong></a> </li>
+                        <li><a href="{{ route('peru-6-days') }}"><strong>Peru 6 days</strong></a> </li>
+                        <li><a href="{{ route('peru-8-days') }}"><strong>Peru 8 days</strong></a> </li>
                     </ul>
 
                     <!-------------Boton Top---------->

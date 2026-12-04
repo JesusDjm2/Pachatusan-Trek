@@ -1,9 +1,9 @@
 @extends('layouts.admin')
 
 @section('metas')
-    <title>{{ $country->nombre }} - Destinos en PachatusanTrek</title>
+    <title>{{ $country->nombre }} - Destinations at PachatusanTrek</title>
     <meta name="description"
-        content="Explora todos nuestros tours en {{ $country->nombre }}. Descubre las mejores experiencias de viaje." />
+        content="Explore all our tours in {{ $country->nombre }}. Discover the best travel experiences." />
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:title" content="{{ $country->nombre }}">
     <meta property="og:type" content="website">
@@ -30,7 +30,7 @@
                 </picture>
                 <div class="content-overlay">
                     <h1>{{ $country->nombre }}</h1>
-                    <p><i class="fa fa-globe"></i> Descubre nuestros tours en {{ $country->nombre }}</p>
+                    <p><i class="fa fa-globe"></i> Discover our tours in {{ $country->nombre }}</p>
                     @if (session('flash'))
                         <div class="alert alert-{{ session('flash')['type'] }} alert-dismissible fade show" role="alert">
                             {{ session('flash')['message'] }}
@@ -43,11 +43,11 @@
 
         <div id="separador"></div>
 
-        <div class="container">
+        <div class="container pt-5">
             <div class="row">
                 <div class="col-12 text-center mb-4">
-                    <h2>Tours en {{ $country->nombre }}</h2>
-                    <p>Descubre todas nuestras experiencias disponibles en este destino</p>
+                    <h2>Tours in {{ $country->nombre }}</h2>
+                    <p>Discover all our available experiences in this destination</p>
                 </div>
             </div>
 
@@ -74,8 +74,8 @@
                 @empty
                     <div class="col-12 text-center">
                         <div class="alert alert-info">
-                            <h4>Próximamente</h4>
-                            <p>Estamos preparando nuevos tours en {{ $country->nombre }}. ¡Vuelve pronto!</p>
+                            <h4>Coming soon</h4>
+                            <p>We are preparing new tours in {{ $country->nombre }}. Check back soon!</p>
                         </div>
                     </div>
                 @endforelse

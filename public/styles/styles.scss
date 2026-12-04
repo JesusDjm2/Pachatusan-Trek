@@ -1630,3 +1630,256 @@ a {
   background-image: url(../img/full/hero-guidness.jpg), url(../img/full/social-projects-pachatusan-trek.jpg);
   background-position: center 62%, center;
 }
+/* Un Millón de Árboles para Machu Picchu / One Million Trees (mobile first) */
+.banner-reforestacion {
+  background-image: url(../img/reforestacion/hero-reforestacion-machu-picchu.jpg);
+  background-position: center;
+  min-height: 100dvh;
+}
+.banner-reforestacion .banner-content {
+  width: 100%;
+  max-width: 900px;
+  padding-inline: 1rem;
+  box-sizing: border-box;
+}
+.banner-reforestacion .banner-content h1 {
+  font-size: clamp(1.6rem, 6vw, 2.6rem);
+  overflow-wrap: break-word;
+}
+.reforest {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #33414e;
+}
+.reforest h2 {
+  font-size: clamp(1.5rem, 3vw + 1rem, 2.2rem);
+  font-weight: 700;
+  color: #1f3b2c;
+  margin-bottom: 1rem;
+}
+.reforest-section {
+  padding: 3rem 0;
+  background: #fff;
+}
+.reforest-section--alt {
+  background: #f3f7f2;
+}
+.reforest-eyebrow {
+  margin: 0 0 .35rem;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #3e8e41;
+}
+.reforest-narrow {
+  max-width: 70ch;
+  margin-inline: auto;
+}
+.reforest-pledge {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid #dfe9dc;
+  border-left: 6px solid #3e8e41;
+  box-shadow: 0 6px 20px rgba(31, 59, 44, .08);
+}
+.reforest-pledge__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e5f2e3;
+  color: #3e8e41;
+  font-size: 1.6rem;
+}
+.reforest-pledge__title {
+  color: #2e7d32 !important;
+}
+.reforest-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.reforest-logos img {
+  height: 80px;
+  width: auto;
+  max-width: 100%;
+  border-radius: 8px;
+}
+.reforest-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+.reforest-img--tall {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 35%;
+}
+.reforest-stats {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: .75rem;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+.reforest-stats li {
+  padding: 1rem;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #dfe9dc;
+  text-align: center;
+}
+.reforest-stats strong {
+  display: block;
+  font-size: 1.6rem;
+  color: #2e7d32;
+  line-height: 1.2;
+}
+.reforest-stats span {
+  font-size: .9rem;
+  color: #5b6b78;
+}
+.reforest-timeline {
+  list-style: none;
+  margin: 1.25rem 0;
+  padding: 0;
+}
+.reforest-timeline li {
+  position: relative;
+  padding: .75rem 1rem .75rem 1.25rem;
+  margin-bottom: .75rem;
+  border-left: 4px solid #d9534f;
+  border-radius: 0 10px 10px 0;
+  background: #fdf3f2;
+}
+.reforest-timeline__year {
+  display: block;
+  font-weight: 700;
+  color: #b23b37;
+}
+.reforest-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+.reforest-gallery figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .08);
+}
+.reforest-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.reforest-gallery figcaption {
+  padding: .6rem .9rem;
+  font-size: .9rem;
+  color: #5b6b78;
+}
+.reforest-certs {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+.reforest-certs a {
+  display: block;
+  text-decoration: none;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e6ebf1;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .08);
+  background: #fff;
+}
+.reforest-certs img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.reforest-certs span {
+  display: block;
+  padding: .75rem;
+  text-align: center;
+  font-weight: 600;
+  color: #33414e;
+}
+.reforest-cta {
+  padding: 3rem 0;
+  background: linear-gradient(135deg, #1f3b2c, #2e7d32);
+  color: #fff;
+}
+.reforest-cta h2 {
+  color: #fff;
+}
+.reforest-cta__actions {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+.reforest-cta__actions .btn {
+  min-height: 48px;
+}
+@media (min-width: 576px) {
+  .reforest-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .reforest-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .reforest-cta__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+@media (min-width: 768px) {
+  .reforest-section,
+  .reforest-cta {
+    padding: 4.5rem 0;
+  }
+  .reforest-pledge {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 2rem 2.5rem;
+  }
+  .reforest-certs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 992px) {
+  .reforest-gallery {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .reforest-img--tall {
+    aspect-ratio: 874 / 1000;
+    max-height: 560px;
+  }
+}
+@media (hover: hover) {
+  .reforest-certs a {
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .reforest-certs a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .14);
+  }
+}

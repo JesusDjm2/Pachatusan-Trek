@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <title>PachatusanTrek - Travel Agency & Tour Operator for Perú</title>
+    <title>PachatusanTrek - Travel Agency & Tour Operator for Peru</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="{{ asset('styles/font-awesome.minbb49.css') }}">
@@ -179,6 +179,15 @@
                                             <h4 class="title">Inca Trail Guidelines</h4>
                                         </a>
                                     </div>
+                                    <div class="list-item text-center">
+                                        <a href="{{ route('reforestation') }}" title="One Million Trees for Machu Picchu">
+                                            <div style="width: 100%; overflow: hidden; height:110px">
+                                                <img src="{{ asset('img/thumb/un-millon-de-arboles.jpg') }}"
+                                                    alt="One Million Trees for Machu Picchu" loading="lazy">
+                                            </div>
+                                            <h4 class="title">One Million Trees</h4>
+                                        </a>
+                                    </div>
                                 </div>
                             </li>
                             {{-- <li class="menu-item-has-children">
@@ -324,7 +333,7 @@
                     <p>
                         <i class="fa fa-map-marker"></i> {{-- Urb. Villa Unión Huancaro G-4 Residencial Los Fresnos Dpto
                         B-502 --}}
-                        Santiago – Cusco – Perú
+                        Santiago – Cusco – Peru
                     </p>
                     <p><i class="fa fa-phone fa-sm"></i> (51-84) 231817 </p>
                     <p><i class="fab fa-whatsapp fa-sm"></i> (51-84) 984 103757</p>

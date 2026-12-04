@@ -39,6 +39,7 @@ Route::get('contact-Pachatusan-Trek', [EnEnlacesController::class, 'contact'])->
 Route::get('certificates', [EnEnlacesController::class, 'certificates'])->name('certificates');
 Route::get('social-projects', [EnEnlacesController::class, 'social'])->name('social');
 Route::get('inca-trail-guidelines', [EnEnlacesController::class, 'guidelines'])->name('guidelines');
+Route::get('one-million-trees-machu-picchu', [EnEnlacesController::class, 'reforestation'])->name('reforestation');
 Route::get('search-tours', [EnEnlacesController::class, 'search'])->name('search');
 
 /* Route::get('testimonials',  [EnEnlacesController::class, 'testimonials'])->name('testimonials');
@@ -59,6 +60,7 @@ Route::get('Nosotros', [EnEnlacesController::class, 'nosotros'])->name('nosotros
 Route::get('Certificados', [EnEnlacesController::class, 'certificados'])->name('certificados');
 Route::get('Proyectos-Sociales', [EnEnlacesController::class, 'proyectos'])->name('proyectos');
 Route::get('Reglamento-Camino-Inca', [EnEnlacesController::class, 'reglamento'])->name('reglamento');
+Route::get('Un-Millon-de-Arboles-Machu-Picchu', [EnEnlacesController::class, 'reforestacion'])->name('reforestacion');
 Route::get('Contacto', [EnEnlacesController::class, 'contacto'])->name('contacto');
 Route::get('buscar-tours', [EnEnlacesController::class, 'searches'])->name('searches');
 

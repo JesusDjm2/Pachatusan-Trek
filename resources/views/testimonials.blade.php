@@ -1,7 +1,7 @@
 @extends('layouts.general-en')
 @section('metas')
     <title>Find what our customer says about Andean Exclusive Tours</title>
-    <meta name="keywords" content="Experiences in Perú, opinions, Lima, Cusco, Exclusive, luxury, testimonials" />
+    <meta name="keywords" content="Experiences in Peru, opinions, Lima, Cusco, Exclusive, luxury, testimonials" />
     <meta property="og:description" content="opinions from customer of Andean Exclusive." />
     <meta property="og:url" content="https://www.andeanexclusive.com/testimonials">
     <meta property="og:title" content="Find what our customer says about Andean Exclusive Tours">

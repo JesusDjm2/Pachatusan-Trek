@@ -179,6 +179,15 @@
                                             <h4 class="title">Reglamento Camino Inca</h4>
                                         </a>
                                     </div>
+                                    <div class="list-item text-center">
+                                        <a href="{{ route('reforestacion') }}" title="Un Millón de Árboles para Machu Picchu">
+                                            <div style="width: 100%; overflow: hidden; height:110px">
+                                                <img src="{{ asset('img/thumb/un-millon-de-arboles.jpg') }}"
+                                                    alt="Un Millón de Árboles para Machu Picchu" loading="lazy">
+                                            </div>
+                                            <h4 class="title">Un Millón de Árboles</h4>
+                                        </a>
+                                    </div>
                                 </div>
                             </li>
                             <li>

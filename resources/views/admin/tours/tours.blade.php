@@ -2,7 +2,7 @@
 @section('contenido')
     <section class="banner-tours">
         <div class="banner-content container">
-            <h1>Tours around Perú </h1>
+            <h1>Tours around Peru </h1>
             <h5>
                 Discover the most iconic tourist destinations in Peru and neighboring countries such as Bolivia, Brazil,
                 Chile, and Argentina. We design unique travel experiences through Patagonia, the Brazilian Amazon, and

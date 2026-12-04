@@ -249,4 +249,14 @@ class EnEnlacesController extends Controller
         return view('reglamento-camino-inca');
     }
 
+    public function reforestation()
+    {
+        return view('one-million-trees');
+    }
+
+    public function reforestacion()
+    {
+        return view('un-millon-de-arboles');
+    }
+
 }

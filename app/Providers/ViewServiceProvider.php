@@ -46,7 +46,7 @@ class ViewServiceProvider extends ServiceProvider
             'SubCategories-English/north-and-south' => 'SubCategorias-Espanol/norte-y-sur',
             'category/Treks' => 'categoria/Caminatas',
             'category/Expeditions' => 'categoria/Expediciones',
-            'category/Tours' => 'categoria/Tours',
+            'category/Tours' => 'categoria/Viajes',
         ];
         $slugMapEsToEn = [];
         foreach ($slugMapEnToEs as $en => $es) {
@@ -61,6 +61,7 @@ class ViewServiceProvider extends ServiceProvider
             'certificates' => 'certificados',
             'social' => 'proyectos',
             'guidelines' => 'reglamento',
+            'reforestation' => 'reforestacion',
             'treks' => 'trekses',
             'expeditions' => 'expediciones',
             'cusco' => 'valle',
@@ -97,7 +98,9 @@ class ViewServiceProvider extends ServiceProvider
                 ? url($translatedSlug)
                 : (isset($routeMapEnToEs[$currentRoute])
                     ? route($routeMapEnToEs[$currentRoute], $params)
-                    : route('inicio'));
+                    : ($currentRoute === 'public.country.show' && isset($params['slug']) && Pais::where('slug', $params['slug'])->exists()
+                        ? route('public.pais.show', $params['slug'])
+                        : route('inicio')));
 
             // Solo países con al menos un tour en la categoría "Tours" (tabla categories)
             $countriesConTours = Country::whereHas('tours', function ($q) {
@@ -140,7 +143,9 @@ class ViewServiceProvider extends ServiceProvider
                 ? url($translatedSlug)
                 : (isset($routeMapEsToEn[$currentRoute])
                     ? route($routeMapEsToEn[$currentRoute], $params)
-                    : route('index'));
+                    : ($currentRoute === 'public.pais.show' && isset($params['slug']) && Country::where('slug', $params['slug'])->exists()
+                        ? route('public.country.show', $params['slug'])
+                        : route('index')));
 
             $view->with([
                 'categoriasConSubcategorias' => $categoriasConSubcategorias,

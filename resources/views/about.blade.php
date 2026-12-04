@@ -561,6 +561,46 @@
             </div>
             <div class="team-member">
                 <div class="team-photo m-auto">
+                    <img src="{{ asset('img/staff/GINA-ZANABRIA.jpg') }}" alt="Gina Belén Zanabria">
+                </div>
+                <div class="team-info p-3">
+                    <h3 class="team-name">Gina Belén Zanabria</h3>
+                    <p class="team-position">Accountant Assistance</p>
+                    <p class="team-description">
+                        I was born in Cusco and grew up in Puerto Maldonado. I studied Accounting at the Universidad
+                        Andina del Cusco, and I'm currently studying English. I like to stay up to date on topics
+                        related to my profession, and I consider continuous learning an important part of my
+                        personal and professional development.
+                        <br><br>
+                        I enjoy traveling, learning about new cultures, listening to music, and singing. I have
+                        visited several countries and traveled through much of Peru, experiences that have allowed
+                        me to broaden my perspective and value the diversity of each place.
+                        <br><br>
+                        In addition, I have deep respect and affection for animals, as well as for caring for and
+                        protecting the environment.
+                    </p>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo m-auto">
+                    <img src="{{ asset('img/staff/Foto-Nina.jpeg') }}" alt="Nina Pozo">
+                </div>
+                <div class="team-info p-3">
+                    <h3 class="team-name">Nina Pozo</h3>
+                    <p class="team-position">Operations</p>
+                    <p class="team-description">
+                        I'm Nina, I was born in Cusco, and I'm a computer and information technology technician. I
+                        consider myself a curious and creative person; I'm passionate about nature, and one of my
+                        dreams is to study entomology.
+                        <br><br>
+                        I enjoy doing theater, dancing, traveling, having new experiences, and discovering new
+                        hobbies. I consider myself cheerful, sociable, adaptable, and always willing to learn new
+                        things.
+                    </p>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo m-auto">
                     <img src="{{ asset('img/staff/Martha.jpg') }}" alt="Martha Orozco Castro">
                 </div>
                 <div class="team-info p-3">

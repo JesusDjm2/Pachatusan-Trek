@@ -166,7 +166,7 @@
     <div class="container">
         <div class="row relacionados">
             <div class="col-lg-12">
-                <h2>Exclusive Tours for Perú</h2>
+                <h2>Exclusive Tours for Peru</h2>
                 @foreach ($tours->take(3) as $tour)
                     <div class="col-lg-4">
                         <div class="card">
