@@ -3,6 +3,10 @@
     "allow": [
       "Bash(php artisan *)",
       "Bash(php -r \"echo 'Blade syntax check' . PHP_EOL;\")",
+      "Bash(php -v)",
+      "Bash(mysql -u root -e \"CREATE DATABASE IF NOT EXISTS pachatusantrek CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\")",
+      "PowerShell(& \"C:\\\\xampp\\\\mysql\\\\bin\\\\mysql.exe\" -u root -e \"CREATE DATABASE IF NOT EXISTS pachatusantrek CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\" 2>&1)",
+      "Bash(dir \"c:\\\\xampp\\\\htdocs\\\\Pachatusantrek\\\\resources\\\\views\")",
       "Bash(grep -rl \"route\\('mensaje01'\\)\\\\|route\\('mensaje02'\\)\\\\|route\\('bookindex2'\\)\\\\|route\\('bookes'\\)\\\\|route\\('reviews.store'\\)\" resources/views)",
       "Read(//tmp/**)",
       "Bash(node scripts/tmp-add-recaptcha-attr.js /tmp/recaptcha_files.txt)",
