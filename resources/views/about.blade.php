@@ -76,28 +76,43 @@
                     <h3 class="text-secondary">Services</h3>
                     <h2>We offer you:</h2>
                 </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Travel Consultants</h4>
-                    <p>We bring you the best choices of tourist services so that your trip exceeds your expectations.</p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Office and field operations</h4>
-                    <p>We offer the choice of traditional and adventure trips, all with transport, guide, office and field
-                        staff.</p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Traditional and trekking guides</h4>
-                    <p>We bring you qualified guides, with extensive knowledge, who will take you on a fantastic trip
-                        through the history and geography of the Andes.</p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Tailor-made trips</h4>
-                    <p>We adapt our services to suit your timeframe, budget, destination and trip planning.</p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Reservations</h4>
-                    <p>You can reserve flights, hotels, transfers, restaurants and excursions with the security of knowing
-                        you will get the service agreed upon.</p>
+                <div class="col-12">
+                    <div class="services-grid">
+                        <article class="service-card">
+                            <span class="service-card__number">01</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-compass"></i></div>
+                            <h4>Travel Consultants</h4>
+                            <p>We bring you the best choices of tourist services so that your trip exceeds your
+                                expectations.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">02</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-route"></i></div>
+                            <h4>Office and field operations</h4>
+                            <p>We offer the choice of traditional and adventure trips, all with transport, guide, office
+                                and field staff.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">03</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-person-hiking"></i></div>
+                            <h4>Traditional and trekking guides</h4>
+                            <p>We bring you qualified guides, with extensive knowledge, who will take you on a fantastic
+                                trip through the history and geography of the Andes.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">04</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <h4>Tailor-made trips</h4>
+                            <p>We adapt our services to suit your timeframe, budget, destination and trip planning.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">05</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-calendar-check"></i></div>
+                            <h4>Reservations</h4>
+                            <p>You can reserve flights, hotels, transfers, restaurants and excursions with the security
+                                of knowing you will get the service agreed upon.</p>
+                        </article>
+                    </div>
                 </div>
                 <div class="col-lg-12 mt-5">
                     <h2 class="">Our Values:</h2>
@@ -190,6 +205,7 @@
     </section> --}}
     <section class="bg-light">
         <div class="container">
+            <p class="accordion-hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Click on each item to see more details</p>
             <div class="accordion company-info-accordion pb-2" id="companyAccordion">
                 <div class="accordion-item">
                     <h2 class="accordion-header" id="headingOne">

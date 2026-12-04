@@ -4,10 +4,9 @@
         <div class="banner-content container">
             <h1>Tours around Perú </h1>
             <h5>
-                Tour many of the important places in Cusco and the surrounding Sacred Valley. Visit places that have
-                significant religious importance to the Incas and the local communities that still exist there. Take in
-                Cusco, Sacsayhuaman, the Sacred Valley – Pisac, Ollantaytambo, Yucay and many more of the beautiful towns
-                that exist here.
+                Discover the most iconic tourist destinations in Peru and neighboring countries such as Bolivia, Brazil,
+                Chile, and Argentina. We design unique travel experiences through Patagonia, the Brazilian Amazon, and
+                the majestic Uyuni Salt Flats, combining adventure, culture, and nature with outstanding service.
             </h5>
             <a href="#empezar" class="scroll-down-btn">
                 <i class="fas fa-chevron-down"></i>

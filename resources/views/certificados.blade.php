@@ -124,7 +124,7 @@
 
                             <div class="col-lg-6 d-flex flex-column align-items-center justify-content-center">
 
-                                <h4>Senarp – Inca Trail</h4>
+                                <h4>SERNANP – Inca Trail</h4>
 
                                 <p class="text-center">
 
@@ -162,7 +162,7 @@
 
                             <div class="col-lg-6 d-flex flex-column align-items-center justify-content-center">
 
-                                <h4>Senarp</h4>
+                                <h4>SERNANP</h4>
 
                                 <p class="text-center">
 

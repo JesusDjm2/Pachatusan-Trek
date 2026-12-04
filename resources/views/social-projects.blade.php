@@ -16,6 +16,7 @@
 
     <section class="bg-light" id="empezar">
         <div class="container pt-5">
+            <p class="accordion-hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Click on each project to see more details</p>
             <div class="accordion company-info-accordion pb-2" id="companyAccordion">
                 <div class="accordion-item">
                     <h2 class="accordion-header" id="headingOne">
@@ -152,6 +153,7 @@
     </section>
     <section class="bg-light">
         <div class="container pt-5">
+            <p class="accordion-hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Click on each project to see more details</p>
             <div class="accordion company-info-accordion pb-2" id="companyAccordion">
                 <div class="accordion-item">
                     <h2 class="accordion-header" id="headingFour">

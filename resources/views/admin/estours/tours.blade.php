@@ -4,16 +4,11 @@
 
     <section class="banner-tours">
         <div class="banner-content container">
-            <h1>Tours</h1>
+            <h1>Viajes</h1>
             <h5>
-                Recorra muchos de los lugares importantes de Cusco y el Valle Sagrado que lo rodea. Visite lugares que
-
-                tienen una importancia religiosa significativa para los incas y las comunidades locales que aún existen
-
-                allí. Visite Cusco, Sacsayhuaman, el Valle Sagrado – Pisac, Ollantaytambo, Yucay y muchos más de los
-
-                hermosos pueblos que existen aquí.
-
+                Descubre los destinos turísticos más emblemáticos de Perú y países vecinos como Bolivia, Brasil, Chile
+                y Argentina. Diseñamos experiencias de viaje únicas por la Patagonia, la Amazonia brasileña y las
+                majestuosas Salinas de Uyuni, combinando aventura, cultura y naturaleza con un servicio excepcional.
             </h5>
             <a href="#empezar" class="scroll-down-btn">
                 <i class="fas fa-chevron-down"></i>

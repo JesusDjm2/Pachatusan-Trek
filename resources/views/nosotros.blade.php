@@ -76,31 +76,44 @@
                     <h3 class="text-secondary">Servicios</h3>
                     <h2>Te ofrecemos:</h2>
                 </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Consultores de viajes</h4>
-                    <p>Te acercamos las mejores opciones de servicios turísticos para que tu viaje supere tus expectativas.
-                    </p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Operaciones de oficina y de campo</h4>
-                    <p>Ofrecemos la opción de viajes tradicionales y de aventura, todos con transporte, guía, personal de
-                        oficina y de campo.</p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Guías tradicionales y de trekking</h4>
-                    <p>
-                        Te traemos guías calificados, con amplios conocimientos, que te llevarán a un fantástico viaje por
-                        la historia y geografía de los Andes.
-                    </p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Viajes a medida</h4>
-                    <p>Adaptamos nuestros servicios a su horario, presupuesto, destino y planificación del viaje.</p>
-                </div>
-                <div class="col-lg-2 card p-3">
-                    <h4>Reservas</h4>
-                    <p>Puede reservar vuelos, hoteles, traslados, restaurantes y excursiones con la seguridad de que
-                        obtendrá el servicio acordado.</p>
+                <div class="col-12">
+                    <div class="services-grid">
+                        <article class="service-card">
+                            <span class="service-card__number">01</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-compass"></i></div>
+                            <h4>Consultores de viajes</h4>
+                            <p>Te acercamos las mejores opciones de servicios turísticos para que tu viaje supere tus
+                                expectativas.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">02</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-route"></i></div>
+                            <h4>Operaciones de oficina y de campo</h4>
+                            <p>Ofrecemos la opción de viajes tradicionales y de aventura, todos con transporte, guía,
+                                personal de oficina y de campo.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">03</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-person-hiking"></i></div>
+                            <h4>Guías tradicionales y de trekking</h4>
+                            <p>Te traemos guías calificados, con amplios conocimientos, que te llevarán a un fantástico
+                                viaje por la historia y geografía de los Andes.</p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">04</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <h4>Viajes a medida</h4>
+                            <p>Adaptamos nuestros servicios a su horario, presupuesto, destino y planificación del viaje.
+                            </p>
+                        </article>
+                        <article class="service-card">
+                            <span class="service-card__number">05</span>
+                            <div class="service-card__icon"><i class="fa-solid fa-calendar-check"></i></div>
+                            <h4>Reservas</h4>
+                            <p>Puede reservar vuelos, hoteles, traslados, restaurantes y excursiones con la seguridad de
+                                que obtendrá el servicio acordado.</p>
+                        </article>
+                    </div>
                 </div>
                 <div class="col-lg-12 mt-5">
                     <h2 class="">Nuestros Valores:</h2>
@@ -125,6 +138,7 @@
     </section>
     <section class="bg-light">
         <div class="container">
+            <p class="accordion-hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Haz clic en cada opción para ver más detalles</p>
             <div class="accordion company-info-accordion pb-2" id="companyAccordion">
                 <div class="accordion-item">
                     <h2 class="accordion-header" id="headingOne">

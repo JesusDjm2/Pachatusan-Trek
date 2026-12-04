@@ -188,7 +188,7 @@
                                 Patagonia, the Brazilian Amazon, and the majestic Uyuni Salt Flats, combining adventure,
                                 culture, and nature with outstanding service.
                             </p>
-                            <a href="{{ route('entours') }}" class="btn btn-primary btn-sm">View tours</a>
+                            <a href="{{ route('entours') }}" class="btn btn-primary btn-sm">View Tours</a>
                         </div>
                     </div>
                 </div>

@@ -1391,3 +1391,242 @@ a {
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
+
+/* ==========================================================================
+   About Us / Nosotros: tarjetas de servicios
+   ========================================================================== */
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 8px 0 24px;
+}
+.services-grid .service-card {
+  position: relative;
+  flex: 0 1 calc((100% - 4 * 24px) / 5);
+  display: flex;
+  flex-direction: column;
+  padding: 32px 24px 28px;
+  background: #fff;
+  border: 1px solid #e6ebf1;
+  border-radius: 16px;
+  text-align: left;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px -12px rgba(16, 24, 40, 0.1);
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.services-grid .service-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #32659a, #6a9fd4);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.services-grid .service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(50, 101, 154, 0.25);
+  box-shadow: 0 2px 4px rgba(16, 24, 40, 0.04), 0 22px 40px -18px rgba(50, 101, 154, 0.35);
+}
+.services-grid .service-card:hover::before {
+  transform: scaleX(1);
+}
+.services-grid .service-card__number {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #c3cfdc;
+  font-variant-numeric: tabular-nums;
+}
+.services-grid .service-card__icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  background: rgba(50, 101, 154, 0.08);
+  color: #32659a;
+  font-size: 22px;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+.services-grid .service-card:hover .service-card__icon {
+  background: #32659a;
+  color: #fff;
+}
+.our-values .services-grid .service-card h4 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1d2939;
+  text-align: left;
+}
+.our-values .services-grid .service-card p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #5b6675;
+  text-align: left;
+}
+@media (max-width: 1199.98px) {
+  .services-grid .service-card {
+    flex-basis: calc((100% - 2 * 24px) / 3);
+  }
+}
+@media (max-width: 767.98px) {
+  .services-grid {
+    gap: 16px;
+  }
+  .services-grid .service-card {
+    flex-basis: calc((100% - 16px) / 2);
+    padding: 28px 20px 24px;
+  }
+}
+@media (max-width: 575.98px) {
+  .services-grid .service-card {
+    flex-basis: 100%;
+  }
+}
+
+/* ==========================================================================
+   Acordeones (About, Nosotros, Proyectos sociales, Camino Inca):
+   indicador +/− y estados para que se vea que se pueden abrir
+   ========================================================================== */
+.accordion-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 0 2em;
+  font-size: 14px;
+  color: #6b7785;
+}
+.accordion-hint i {
+  color: #32659a;
+  animation: accordion-hint-tap 1.8s ease-in-out infinite;
+}
+@keyframes accordion-hint-tap {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-3px); }
+}
+@media (max-width: 768px) {
+  .accordion-hint {
+    padding: 0 1em;
+  }
+}
+.company-info-accordion .accordion-item {
+  margin-bottom: 12px;
+  border: 1px solid #e6ebf1;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.company-info-accordion .accordion-item:hover {
+  border-color: rgba(50, 101, 154, 0.35);
+  box-shadow: 0 10px 24px -14px rgba(50, 101, 154, 0.4);
+}
+.company-info-accordion .accordion-item .accordion-header .accordion-button,
+.company-info-accordion .accordion-item .accordion-header .accordion-button.collapsed {
+  position: relative;
+  gap: 16px;
+  padding: 18px 20px 18px 26px;
+  border-radius: 0;
+  background-color: #fff;
+  color: #1d2939;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+/* barra de acento a la izquierda */
+.company-info-accordion .accordion-item .accordion-header .accordion-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: #32659a;
+  opacity: 0.25;
+  transition: opacity 0.25s ease;
+}
+/* indicador circular con + (cerrado) y − (abierto) */
+.company-info-accordion .accordion-item .accordion-header .accordion-button::after {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  margin-left: auto;
+  border-radius: 50%;
+  background-color: rgba(50, 101, 154, 0.1);
+  background-image: linear-gradient(#32659a, #32659a), linear-gradient(#32659a, #32659a);
+  background-size: 12px 2px, 2px 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: none;
+  transition: background-color 0.25s ease, background-size 0.25s ease, transform 0.25s ease;
+}
+.company-info-accordion .accordion-item .accordion-header .accordion-button.collapsed:hover {
+  background-color: #f6f9fc;
+  color: #32659a;
+}
+.company-info-accordion .accordion-item .accordion-header .accordion-button.collapsed:hover::after {
+  transform: scale(1.08);
+  background-color: rgba(50, 101, 154, 0.18);
+}
+.company-info-accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) {
+  background-color: #f4f8fc;
+  color: #32659a;
+}
+.company-info-accordion .accordion-item .accordion-header .accordion-button:not(.collapsed)::before {
+  opacity: 1;
+}
+.company-info-accordion .accordion-item .accordion-header .accordion-button:not(.collapsed)::after {
+  background-color: #32659a;
+  background-image: linear-gradient(#fff, #fff), linear-gradient(#fff, #fff);
+  background-size: 12px 2px, 2px 0;
+  transform: none;
+}
+.company-info-accordion .accordion-item .accordion-header .accordion-button:focus-visible {
+  outline: 2px solid #32659a;
+  outline-offset: -2px;
+}
+.company-info-accordion .accordion-item .accordion-collapse {
+  border-top: 1px solid #eef2f6;
+}
+.company-info-accordion .accordion-item .accordion-collapse .accordion-body {
+  padding: 18px 26px 22px;
+  line-height: 1.7;
+  color: #5b6675;
+}
+@media (prefers-reduced-motion: reduce) {
+  .services-grid .service-card,
+  .services-grid .service-card::before,
+  .company-info-accordion .accordion-item .accordion-header .accordion-button::after {
+    transition: none;
+  }
+  .services-grid .service-card:hover {
+    transform: none;
+  }
+  .accordion-hint i {
+    animation: none;
+  }
+}
+
+/* Inca Trail Guidelines / Reglamento Camino Inca: hero propio.
+   Si hero-guidness.jpg no existe todavía, se ve la imagen anterior como respaldo. */
+.banner-reglamento-camino-inca {
+  background-image: url(../img/full/hero-guidness.jpg), url(../img/full/social-projects-pachatusan-trek.jpg);
+  background-position: center 62%, center;
+}
