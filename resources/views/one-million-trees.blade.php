@@ -222,7 +222,7 @@
                         Sanctuary of Machu Picchu.
                     </p>
                     <div class="reforest-cta__actions">
-                        <a href="{{ route('inca') }}" class="btn btn-light btn-lg">See Inca Trail tours</a>
+                        <a href="{{ route('subcategories.show', 'inca-trail-to-machu-picchu') }}" class="btn btn-light btn-lg">See Inca Trail tours</a>
                         <a href="{{ route('contact') }}" class="btn btn-outline-light btn-lg">Contact us</a>
                     </div>
                 </div>

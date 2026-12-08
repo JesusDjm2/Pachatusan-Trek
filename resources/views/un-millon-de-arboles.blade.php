@@ -227,7 +227,7 @@
                         Histórico de Machu Picchu.
                     </p>
                     <div class="reforest-cta__actions">
-                        <a href="{{ route('incaes') }}" class="btn btn-light btn-lg">Ver Camino Inca</a>
+                        <a href="{{ route('subcategorias.show', 'camino-inca-a-machu-picchu') }}" class="btn btn-light btn-lg">Ver Camino Inca</a>
                         <a href="{{ route('contacto') }}" class="btn btn-outline-light btn-lg">Contáctanos</a>
                     </div>
                 </div>
