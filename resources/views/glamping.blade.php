@@ -1201,7 +1201,7 @@
 ═══════════════════════════════════════════════════════════ --}}
     <section class="glamp-section">
         <div class="container">
-            <h2 class="glamp-main-title">Bathroom Tents</h2>
+            <h2 class="glamp-main-title">Toilet Tents</h2>
             <hr class="glamp-divider">
 
             {{-- Toilet Tent --}}
@@ -1230,18 +1230,21 @@
                     </ul>
                 </div>
                 <div class="col-lg-7">
-                    <div class="row g-3">
-                        <div class="col-6">
-                            <img src="{{ asset('img/glamping/carpa-de-banio-1.webp') }}" alt="Bathroom tent setup"
+                    <div class="row g-3 align-items-center">
+                        <div class="col-sm-6 d-flex flex-column gap-3">
+                            <img src="{{ asset('img/glamping/carpa-de-banio-1.webp') }}" alt="Toilet tent setup"
                                 class="img-glamping">
-                        </div>
-                        <div class="col-6">
                             <img src="{{ asset('img/glamping/carpa-de-banio-2.webp') }}" alt="Portable ecological toilet"
                                 class="img-glamping">
                         </div>
-                        <div class="col-12">
-                            <img src="{{ asset('img/glamping/carpa-de-banio-3.webp') }}" alt="Bathroom tent interior"
-                                class="img-glamping">
+                        <div class="col-sm-6">
+                            <div class="massage-short__frame mx-auto" style="max-width: 265px;">
+                                @include('partials.youtube', [
+                                    'id' => 'KFVCUKtz4RE',
+                                    'title' => 'Pachatusantrek toilet tent at camp',
+                                    'play' => 'Play video',
+                                ])
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1255,21 +1258,14 @@
                     safety in the management of waste."</p>
             </div>
 
-            {{-- Bathroom Accessories + Shower --}}
+            {{-- Toilet Tent Accessories --}}
             <div class="row align-items-center g-5">
                 <div class="col-lg-12">
-                    <p class="glamp-sub-title">Accessories in the Bathroom Tent</p>
+                    <p class="glamp-sub-title">Accessories in the Toilet Tent</p>
                     <p class="glamp-text">
                         In the auxiliary table you will find a mirror and personal hygiene products of the best
                         quality, such as toilet paper and alcohol in disinfectant gel — providing hygiene and
                         comfort in this service.
-                    </p>
-
-                    <p class="glamp-sub-title mt-4">Shower Tent</p>
-                    <p class="glamp-text">
-                        There is nothing more comforting than a hot shower after a day of hiking, after seeing
-                        landscapes and living unforgettable moments. Our service offers a <strong>hot shower based
-                            on solar energy</strong> in a spacious and comfortable tent with a floor.
                     </p>
                 </div>
                 {{-- <div class="col-lg-6">

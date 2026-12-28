@@ -1129,13 +1129,13 @@
 ═══════════════════════════════════════════════════════════ --}}
 <section class="glamp-section">
     <div class="container">
-        <h2 class="glamp-main-title">Carpas Baño</h2>
+        <h2 class="glamp-main-title">Carpas Inodoro</h2>
         <hr class="glamp-divider">
 
-        {{-- Carpa Baño --}}
+        {{-- Carpa Inodoro --}}
         <div class="row align-items-start g-5 mb-5">
             <div class="col-lg-5">
-                <p class="glamp-sub-title">Carpa Baño — The Pett · Cleanwaste · Thetford</p>
+                <p class="glamp-sub-title">Carpa Inodoro — The Pett · Cleanwaste · Thetford</p>
                 <p class="glamp-text">
                     Desarrollando nuestra actividad bajo estándares internacionales de ecoturismo, Pachatusantrek
                     utiliza las ya famosas carpas baño <strong>"The Pett"</strong> (Carpa Baño Ambiental Portátil).
@@ -1158,18 +1158,21 @@
                 </ul>
             </div>
             <div class="col-lg-7">
-                <div class="row g-3">
-                    <div class="col-6">
+                <div class="row g-3 align-items-center">
+                    <div class="col-sm-6 d-flex flex-column gap-3">
                         <img src="{{ asset('img/glamping/carpa-de-banio-1.webp') }}"
-                             alt="Interior carpa baño" class="img-glamping">
-                    </div>
-                    <div class="col-6">
+                             alt="Interior carpa inodoro" class="img-glamping">
                         <img src="{{ asset('img/glamping/carpa-de-banio-2.webp') }}"
                              alt="Sanitario portátil ecológico" class="img-glamping">
                     </div>
-                    <div class="col-12">
-                        <img src="{{ asset('img/glamping/carpa-de-banio-3.webp') }}"
-                             alt="Manejo de residuos carpa baño" class="img-glamping">
+                    <div class="col-sm-6">
+                        <div class="massage-short__frame mx-auto" style="max-width: 265px;">
+                            @include('partials.youtube', [
+                                'id' => 'KFVCUKtz4RE',
+                                'title' => 'Carpa inodoro de Pachatusantrek en el campamento',
+                                'play' => 'Reproducir video',
+                            ])
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1183,22 +1186,14 @@
             e higiene del usuario, y la máxima seguridad en la gestión de residuos."</p>
         </div>
 
-        {{-- Accesorios en el baño + Carpa Ducha --}}
+        {{-- Accesorios en la carpa inodoro --}}
         <div class="row align-items-center g-5">
             <div class="col-lg-12">
-                <p class="glamp-sub-title">Accesorios en el Baño</p>
+                <p class="glamp-sub-title">Accesorios en la Carpa Inodoro</p>
                 <p class="glamp-text">
                     En la mesa auxiliar encontrarán un espejo y los productos de higiene personal que proveemos
                     a nuestros clientes, como papel higiénico y alcohol en gel desinfectante, son de la mejor
                     calidad; proveyendo higiene y comodidad en este servicio.
-                </p>
-
-                <p class="glamp-sub-title mt-4">Carpa Ducha</p>
-                <p class="glamp-text">
-                    No hay nada más reconfortante que una ducha caliente después de un día de caminata, luego
-                    de ver paisajes y vivir momentos inolvidables. Nuestro servicio ofrece una
-                    <strong>ducha caliente en base a energía solar</strong> en una carpa con piso, amplia y
-                    cómoda.
                 </p>
             </div>
         </div>
