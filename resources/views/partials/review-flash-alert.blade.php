@@ -1,5 +1,5 @@
 @push('scripts')
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.14.5/sweetalert2.all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     @if (session('flash') && (session('flash')['type'] ?? null) === 'success')
         <script>
             document.addEventListener('DOMContentLoaded', function() {
