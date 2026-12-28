@@ -408,7 +408,7 @@
         .massage-collage {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
-            grid-auto-rows: 200px;
+            grid-auto-rows: 220px;
             grid-auto-flow: dense;
             gap: 14px;
         }
@@ -435,9 +435,11 @@
         }
 
         .massage-collage__item img {
+            display: block;
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: center 25%;
             transition: transform .7s cubic-bezier(.2, .8, .2, 1);
         }
 
@@ -474,6 +476,10 @@
             .massage-shorts {
                 margin: 0 auto;
             }
+
+            .massage-collage {
+                grid-auto-rows: 175px;
+            }
         }
 
         @media (max-width: 767.98px) {
@@ -488,7 +494,7 @@
 
             .massage-collage {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
-                grid-auto-rows: 150px;
+                grid-auto-rows: 185px;
                 gap: 10px;
             }
         }
@@ -1032,7 +1038,7 @@
 
         {{-- Galería de masajes: las fotos se leen de public/img/glamping/masajes/masaje-01.jpg … masaje-10.jpg --}}
         @php
-            $massageLayout = ['big', '', 'tall', '', 'wide', '', 'tall', '', '', ''];
+            $massageLayout = ['big', '', 'tall', '', 'tall', '', 'tall', '', '', ''];
         @endphp
         <div class="massage-gallery-head">
             <h3>Momentos de relajación en el campamento</h3>
