@@ -73,6 +73,16 @@
             border-radius: 8px;
         }
 
+        .img-glamping-full-wrap {
+        position: relative;
+        min-height: 456px;
+    }
+    .img-glamping.img-glamping-full {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+    }
+
         .img-glamping-tall {
             width: 100%;
             height: 320px;
@@ -229,6 +239,10 @@
                 height: 180px;
             }
 
+            .img-glamping-full-wrap {
+                min-height: 376px;
+            }
+
             .img-glamping-tall,
             .img-placeholder-tall {
                 height: 220px;
@@ -269,11 +283,6 @@
                         ensuring the comfort of our trekkers after the physical efforts of trekking in the Andes mountains.
                     </p>
                     <p class="glamp-text mt-3">
-                        We offer two types of services in the mountains, for which we have differentiated camping equipment,
-                        thus guaranteeing the complete satisfaction of our clients: <strong>Deluxe</strong> and
-                        <strong>Premium</strong> service.
-                    </p>
-                    <p class="glamp-text mt-3">
                         Our equipment is renewed every three years, protecting the quality of service and the comfort of
                         our hikers.
                     </p>
@@ -289,21 +298,17 @@
                 {{-- Images --}}
                 <div class="col-lg-7">
                     <div class="row g-3">
-                        <div class="col-6">
+                        <div class="col-6 d-flex flex-column gap-3">
                             <img src="{{ asset('img/glamping/equipo-de-campamento-pachatusantrek.webp') }}"
                                 alt="Camping Equipment Pachatusantrek" class="img-glamping">
+                            <img src="{{ asset('img/glamping/camping-equipment-02.jpg') }}"
+                                alt="Breakfast table inside the dining tent in the Andes" class="img-glamping"
+                                loading="lazy">
                         </div>
-                        <div class="col-6">
-                            <img src="{{ asset('img/glamping/comedor-1.webp') }}" alt="Dining setup in the Andes"
-                                class="img-glamping">
-                        </div>
-                        <div class="col-6">
-                            <img src="{{ asset('img/glamping/campamento-glamping.webp') }}" alt="Dining setup in the Andes"
-                                class="img-glamping">
-                        </div>
-                        <div class="col-6">
-                            <img src="{{ asset('img/glamping/carpa-de-banio-3.webp') }}" alt="Dining setup in the Andes"
-                                class="img-glamping">
+                        <div class="col-6 img-glamping-full-wrap">
+                            <img src="{{ asset('img/glamping/camping-equipment-01.jpg') }}"
+                                alt="Cheese board and dried fruit served at camp" class="img-glamping img-glamping-full"
+                                loading="lazy">
                         </div>
                     </div>
                 </div>

@@ -61,6 +61,15 @@
         object-fit: cover;
         border-radius: 8px;
     }
+    .img-glamping-full-wrap {
+        position: relative;
+        min-height: 456px;
+    }
+    .img-glamping.img-glamping-full {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+    }
     .img-glamping-tall {
         width: 100%;
         height: 320px;
@@ -156,6 +165,7 @@
     @media (max-width: 768px) {
         .glamp-section { padding: 2.5rem 0; }
         .img-glamping, .img-placeholder { height: 180px; }
+        .img-glamping-full-wrap { min-height: 376px; }
         .img-glamping-tall, .img-placeholder-tall { height: 220px; }
     }
 </style>
@@ -195,11 +205,6 @@
                     exigencias del trekking en las montañas de los Andes.
                 </p>
                 <p class="glamp-text mt-3">
-                    Brindamos dos tipos de servicios en el campo, para lo cual contamos con equipo de campamento
-                    diferenciado, garantizando así la completa satisfacción de nuestros clientes:
-                    <strong>Servicio de Lujo</strong> y <strong>Premium</strong>.
-                </p>
-                <p class="glamp-text mt-3">
                     Nuestro equipo es renovado cada tres años, de esta forma protegemos la calidad de servicio y
                     la comodidad de nuestros caminantes.
                 </p>
@@ -216,21 +221,17 @@
             {{-- Imágenes --}}
             <div class="col-lg-7">
                 <div class="row g-3">
-                    <div class="col-6">
+                    <div class="col-6 d-flex flex-column gap-3">
                         <img src="{{ asset('img/glamping/equipo-de-campamento-pachatusantrek.webp') }}"
                              alt="Equipo de Campamento Pachatusantrek" class="img-glamping">
+                        <img src="{{ asset('img/glamping/camping-equipment-02.jpg') }}"
+                             alt="Mesa de desayuno dentro de la carpa comedor en los Andes" class="img-glamping"
+                             loading="lazy">
                     </div>
-                    <div class="col-6">
-                        <img src="{{ asset('img/glamping/comedor-1.webp') }}"
-                             alt="Comedor en los Andes" class="img-glamping">
-                    </div>
-                    <div class="col-6">
-                        <img src="{{ asset('img/glamping/food-and-gourmet-glamping.jpg') }}"
-                             alt="Platos gourmet Pachatusantrek" class="img-glamping">
-                    </div>
-                    <div class="col-6">
-                        <img src="{{ asset('img/glamping/Hygiene-kit.jpg') }}"
-                             alt="Kit de higiene Pachatusantrek" class="img-glamping">
+                    <div class="col-6 img-glamping-full-wrap">
+                        <img src="{{ asset('img/glamping/camping-equipment-01.jpg') }}"
+                             alt="Tabla de quesos y frutos secos servida en el campamento"
+                             class="img-glamping img-glamping-full" loading="lazy">
                     </div>
                 </div>
             </div>
