@@ -245,7 +245,7 @@
 ═══════════════════════════════════════════════════════════ --}}
 <section class="glamp-section glamp-section-alt">
     <div class="container">
-        <h2 class="glamp-main-title">Equipo de Campamento para Caminatas del Servicio de Lujo</h2>
+        <h2 class="glamp-main-title">Carpas Dormitorio</h2>
         <hr class="glamp-divider">
 
         {{-- REI Kingdom 6 --}}
@@ -253,7 +253,7 @@
             <div class="col-lg-7 order-2 order-lg-1">
                 <div class="row g-3">
                     <div class="col-6">
-                        <img src="{{ asset('img/glamping/tiendas-de-dormir-glamping.webp') }}"
+                        <img src="{{ asset('img/glamping/campamento-tienda.jpg') }}"
                              alt="Carpas dormitorio REI Kingdom 6" class="img-glamping">
                     </div>
                     <div class="col-6">
@@ -271,7 +271,6 @@
                 </div>
             </div>
             <div class="col-lg-5 order-1 order-lg-2">
-                <p class="glamp-sub-title">Carpas Dormitorio</p>
                 <p class="glamp-sub-title" style="color:#1c253b; font-size:1.05rem;">REI CO-OP — KINGDOM 6</p>
                 <p class="glamp-text">
                     Esta carpa ofrece un espacio cómodo y cálido para el descanso ideal durante nuestra caminata.

@@ -330,8 +330,8 @@
                 <div class="col-lg-7 order-2 order-lg-1">
                     <div class="row g-3">
                         <div class="col-6">
-                            <img src="{{ asset('img/glamping/tiendas-de-dormir-glamping.webp') }}"
-                                alt="REI Kingdom 6 tent in the Andes" class="img-glamping">
+                            <img src="{{ asset('img/glamping/campamento-tienda.jpg') }}"
+                                alt="REI Kingdom 6 sleeping tent with two beds" class="img-glamping">
                         </div>
                         <div class="col-6">
                             <img src="{{ asset('img/glamping/campamento-01.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
