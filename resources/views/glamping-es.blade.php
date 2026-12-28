@@ -312,15 +312,15 @@
 
                 <p class="glamp-sub-title mt-4">Colchones</p>
                 <p class="glamp-text">
-                    Cuando hablamos de comodidad no podemos dejar de mencionar nuestros colchones inflables, que
+                    Cuando hablamos de comodidad no podemos dejar de mencionar nuestros colchones, que
                     nos permiten ofrecer máxima comodidad durante el pernocte.
                 </p>
             </div>
             <div class="col-lg-7">
                 <div class="row g-3">
                     <div class="col-6">
-                        <img src="{{ asset('img/glamping/bed-01.jpg') }}"
-                             alt="Cama matrimonial en carpa" class="img-glamping">
+                        <img src="{{ asset('img/glamping/mattresses01.jpg') }}"
+                             alt="Cama con colchón en carpa dormitorio" class="img-glamping" loading="lazy">
                     </div>
                     <div class="col-6">
                         <img src="{{ asset('img/glamping/bed-02.jpg') }}"
@@ -331,8 +331,8 @@
                              alt="Camas twin en carpa" class="img-glamping">
                     </div>
                     <div class="col-6">
-                        <img src="{{ asset('img/glamping/campamento-glamping.webp') }}"
-                             alt="Colchón inflable" class="img-glamping">
+                        <img src="{{ asset('img/glamping/mattresses02.jpg') }}"
+                             alt="Colchones en carpa dormitorio" class="img-glamping" loading="lazy">
                     </div>
                 </div>
             </div>

@@ -388,15 +388,15 @@
 
                     <p class="glamp-sub-title mt-4">Mattresses</p>
                     <p class="glamp-text">
-                        When we talk about comfort we cannot fail to mention our inflatable mattresses, which allow
+                        When we talk about comfort we cannot fail to mention our mattresses, which allow
                         us to offer maximum comfort during the night.
                     </p>
                 </div>
                 <div class="col-lg-7">
                     <div class="row g-3">
                         <div class="col-6">
-                            <img src="{{ asset('img/glamping/bed-01.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
-                                class="img-glamping">
+                            <img src="{{ asset('img/glamping/mattresses01.jpg') }}"
+                                alt="Bed with mattress in a sleeping tent" class="img-glamping" loading="lazy">
                         </div>
                         <div class="col-6">
                             <img src="{{ asset('img/glamping/bed-02.jpg') }}" alt="REI Kingdom 6 tent in the Andes"
@@ -406,8 +406,8 @@
                             <img src="{{ asset('img/glamping/bed-03.jpg') }}" alt="Twin beds in tent" class="img-glamping">
                         </div>
                         <div class="col-6">
-                            <img src="{{ asset('img/glamping/campamento-glamping.webp') }}" alt="Inflatable mattress"
-                                class="img-glamping">
+                            <img src="{{ asset('img/glamping/mattresses02.jpg') }}"
+                                alt="Mattresses in a sleeping tent" class="img-glamping" loading="lazy">
                         </div>
                     </div>
                 </div>
