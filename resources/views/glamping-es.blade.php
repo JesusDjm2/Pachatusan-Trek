@@ -168,6 +168,483 @@
         .img-glamping-full-wrap { min-height: 376px; }
         .img-glamping-tall, .img-placeholder-tall { height: 220px; }
     }
+        /* ── Video destacado: carpa REI Kingdom 6 (YouTube Short, 9:16) ── */
+        .tent-video-feature {
+            display: grid;
+            grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+            align-items: center;
+            gap: clamp(1.75rem, 4vw, 3.5rem);
+            padding: clamp(1.25rem, 3vw, 2.25rem);
+            border-radius: 20px;
+            background: linear-gradient(135deg, #1c253b 0%, #1c253b 55%, #1a6aba 140%);
+            box-shadow: 0 24px 48px -28px rgba(28, 37, 59, .55);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .tent-video-feature::after {
+            content: "";
+            position: absolute;
+            right: -120px;
+            top: -120px;
+            width: 340px;
+            height: 340px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 255, 255, .08), transparent 70%);
+            pointer-events: none;
+        }
+
+        .tent-video-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #0f1524;
+            box-shadow: 0 0 0 6px rgba(255, 255, 255, .06), 0 18px 40px -16px rgba(0, 0, 0, .6);
+        }
+
+        .tent-video-frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .tent-video-feature__body {
+            position: relative;
+            z-index: 1;
+            color: rgba(255, 255, 255, .82);
+        }
+
+        .tent-video-feature__eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            margin-bottom: 1rem;
+            padding: .35rem .85rem;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, .1);
+            color: #fff;
+            font-size: .75rem;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+        }
+
+        .tent-video-feature__eyebrow i {
+            color: #ff4d4d;
+            font-size: .95rem;
+        }
+
+        .tent-video-feature__body h3 {
+            margin: 0 0 .85rem;
+            color: #fff;
+            font-size: clamp(1.4rem, 2.4vw, 2rem);
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .tent-video-feature__body p {
+            max-width: 46ch;
+            margin: 0 0 1.5rem;
+            font-size: 1rem;
+            line-height: 1.75;
+        }
+
+        .tent-video-feature__specs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .6rem;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .tent-video-feature__specs li {
+            display: inline-flex;
+            align-items: center;
+            gap: .45rem;
+            padding: .45rem .9rem;
+            border: 1px solid rgba(255, 255, 255, .16);
+            border-radius: 999px;
+            color: #fff;
+            font-size: .85rem;
+        }
+
+        .tent-video-feature__specs i {
+            color: #7fb5ea;
+        }
+
+        @media (max-width: 767.98px) {
+            .tent-video-feature {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .tent-video-frame {
+                max-width: 280px;
+                margin: 0 auto;
+            }
+
+            .tent-video-feature__body p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .tent-video-feature__specs {
+                justify-content: center;
+            }
+        }
+
+        /* ── Tarjetas Calefacción / Bolsas / Decoración: media uniforme abajo ── */
+        .icon-card.icon-card--media {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .icon-card-media {
+            position: relative;
+            margin-top: auto;
+            aspect-ratio: 4 / 5;
+            border-radius: 14px;
+            overflow: hidden;
+            background: #0f1524;
+        }
+
+        .icon-card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .6s cubic-bezier(.2, .8, .2, 1);
+        }
+
+        .icon-card--media:hover .icon-card-media img {
+            transform: scale(1.04);
+        }
+
+        .icon-card-media--video {
+            display: flex;
+            justify-content: center;
+            background: radial-gradient(circle at 50% 30%, #2a3757 0%, #1c253b 60%, #121a2c 100%);
+        }
+
+        .icon-card-video {
+            position: relative;
+            height: 100%;
+            aspect-ratio: 9 / 16;
+        }
+
+        .icon-card-video iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        /* ── Servicio de masaje: shorts, video destacado y collage ── */
+        .massage-shorts {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+            max-width: 560px;
+            margin-left: auto;
+            padding-bottom: 2.25rem;
+        }
+
+        #massage .check-list,
+        #masajes .check-list {
+            text-align: left;
+        }
+
+        .massage-short {
+            margin: 0;
+        }
+
+        .massage-short:nth-child(2) {
+            transform: translateY(2.25rem);
+        }
+
+        .massage-short__frame {
+            position: relative;
+            aspect-ratio: 9 / 16;
+            border-radius: 18px;
+            overflow: hidden;
+            background: #0f1524;
+            box-shadow: 0 0 0 1px rgba(28, 37, 59, .06), 0 24px 44px -24px rgba(28, 37, 59, .55);
+        }
+
+        .massage-short__frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .massage-gallery-head {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 1rem;
+            margin: 3.5rem 0 1.25rem;
+        }
+
+        .massage-gallery-head h3 {
+            margin: 0;
+            color: #1c253b;
+            font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+            font-weight: 800;
+        }
+
+        .massage-gallery-head p {
+            margin: 0;
+            color: #6b7785;
+            font-size: .92rem;
+        }
+
+        .massage-collage {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-auto-rows: 200px;
+            grid-auto-flow: dense;
+            gap: 14px;
+        }
+
+        .massage-collage__item {
+            position: relative;
+            margin: 0;
+            border-radius: 14px;
+            overflow: hidden;
+            background: #e9edf3;
+        }
+
+        .massage-collage__item--big {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .massage-collage__item--tall {
+            grid-row: span 2;
+        }
+
+        .massage-collage__item--wide {
+            grid-column: span 2;
+        }
+
+        .massage-collage__item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .7s cubic-bezier(.2, .8, .2, 1);
+        }
+
+        .massage-collage__item:hover img {
+            transform: scale(1.05);
+        }
+
+        .massage-collage__placeholder {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: .5rem;
+            border: 2px dashed #c6d0dd;
+            border-radius: inherit;
+            background:
+                linear-gradient(135deg, rgba(26, 106, 186, .06), rgba(28, 37, 59, .02)),
+                #eef2f7;
+            color: #8a97a8;
+            font-size: .8rem;
+            font-weight: 600;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+        }
+
+        .massage-collage__placeholder i {
+            font-size: 1.6rem;
+            color: #a9b6c6;
+        }
+
+        @media (max-width: 991.98px) {
+            .massage-shorts {
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .massage-short:nth-child(2) {
+                transform: none;
+            }
+
+            .massage-gallery-head {
+                flex-direction: column;
+                align-items: start;
+            }
+
+            .massage-collage {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                grid-auto-rows: 150px;
+                gap: 10px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .massage-collage__item img {
+                transition: none;
+            }
+        }
+
+        /* <picture> no altera el layout: la <img> sigue siendo hija directa del contenedor */
+        .glamp-section picture {
+            display: contents;
+        }
+
+        /* ── Servicio de sauna ── */
+        .sauna-section {
+            background: linear-gradient(180deg, #fbf7f2 0%, #ffffff 100%);
+        }
+
+        .sauna-note {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            margin-top: .5rem;
+            padding: .45rem .9rem;
+            border-radius: 999px;
+            background: rgba(214, 120, 52, .1);
+            color: #a4521a;
+            font-size: .82rem;
+            font-weight: 700;
+        }
+
+        .sauna-ritual {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: .5rem 0;
+            margin: 1.5rem 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .sauna-ritual li {
+            display: inline-flex;
+            align-items: center;
+            gap: .45rem;
+            padding: .5rem .85rem;
+            border: 1px solid #e7dfd6;
+            border-radius: 999px;
+            background: #fff;
+            color: #1c253b;
+            font-size: .85rem;
+            font-weight: 600;
+        }
+
+        .sauna-ritual li i {
+            color: #d67834;
+        }
+
+        .sauna-ritual {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: .6rem;
+            counter-reset: ritual;
+        }
+
+        .sauna-ritual li {
+            counter-increment: ritual;
+        }
+
+        .sauna-ritual li::before {
+            content: counter(ritual);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            width: 1.4rem;
+            height: 1.4rem;
+            border-radius: 50%;
+            background: #1c253b;
+            color: #fff;
+            font-size: .7rem;
+            font-weight: 700;
+        }
+
+        .video-frame-wide {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            border-radius: 18px;
+            overflow: hidden;
+            background: #0f1524;
+            box-shadow: 0 0 0 1px rgba(28, 37, 59, .06), 0 28px 50px -28px rgba(28, 37, 59, .6);
+        }
+
+        .video-frame-wide iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .sauna-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 3rem;
+        }
+
+        .sauna-gallery__item {
+            margin: 0;
+            aspect-ratio: 4 / 5;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #efe8e0;
+        }
+
+        .sauna-gallery__item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .7s cubic-bezier(.2, .8, .2, 1);
+        }
+
+        .sauna-gallery__item:hover img {
+            transform: scale(1.04);
+        }
+
+        /* En celular: carrusel horizontal con snap en vez de 3 columnas diminutas */
+        @media (max-width: 767.98px) {
+            .sauna-gallery {
+                grid-template-columns: none;
+                grid-auto-flow: column;
+                grid-auto-columns: 78%;
+                gap: 12px;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                padding-bottom: .5rem;
+                scrollbar-width: none;
+            }
+
+            .sauna-gallery::-webkit-scrollbar {
+                display: none;
+            }
+
+            .sauna-gallery__item {
+                scroll-snap-align: start;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .sauna-gallery__item img {
+                transition: none;
+            }
+        }
+
 </style>
 @endsection
 
@@ -224,14 +701,20 @@
                     <div class="col-6 d-flex flex-column gap-3">
                         <img src="{{ asset('img/glamping/equipo-de-campamento-pachatusantrek.webp') }}"
                              alt="Equipo de Campamento Pachatusantrek" class="img-glamping">
-                        <img src="{{ asset('img/glamping/camping-equipment-02.jpg') }}"
-                             alt="Mesa de desayuno dentro de la carpa comedor en los Andes" class="img-glamping"
-                             loading="lazy">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/camping-equipment-02.jpg',
+                            'alt' => 'Mesa de desayuno dentro de la carpa comedor en los Andes',
+                            'class' => 'img-glamping',
+                            'sizes' => '(min-width: 992px) 340px, 50vw',
+                        ])
                     </div>
                     <div class="col-6 img-glamping-full-wrap">
-                        <img src="{{ asset('img/glamping/camping-equipment-01.jpg') }}"
-                             alt="Tabla de quesos y frutos secos servida en el campamento"
-                             class="img-glamping img-glamping-full" loading="lazy">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/camping-equipment-01.jpg',
+                            'alt' => 'Tabla de quesos y frutos secos servida en el campamento',
+                            'class' => 'img-glamping img-glamping-full',
+                            'sizes' => '(min-width: 992px) 340px, 50vw',
+                        ])
                     </div>
                 </div>
             </div>
@@ -253,8 +736,12 @@
             <div class="col-lg-7 order-2 order-lg-1">
                 <div class="row g-3">
                     <div class="col-6">
-                        <img src="{{ asset('img/glamping/campamento-tienda.jpg') }}"
-                             alt="Carpas dormitorio REI Kingdom 6" class="img-glamping">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/campamento-tienda.jpg',
+                            'alt' => 'Carpas dormitorio REI Kingdom 6',
+                            'class' => 'img-glamping',
+                            'sizes' => '(min-width: 992px) 340px, 50vw',
+                        ])
                     </div>
                     <div class="col-6">
                         <img src="{{ asset('img/glamping/campamento-01.jpg') }}"
@@ -290,6 +777,28 @@
             </div>
         </div>
 
+        {{-- Video: REI Kingdom 6 --}}
+        <div class="tent-video-feature mb-5">
+            <div class="tent-video-frame">
+                @include('partials.youtube', [
+                    'id' => 'S0ltiIFhl2Y',
+                    'title' => 'Carpa dormitorio REI Kingdom 6 en un campamento de Pachatusantrek',
+                    'play' => 'Reproducir video',
+                ])
+            </div>
+            <div class="tent-video-feature__body">
+                <span class="tent-video-feature__eyebrow"><i class="fa-solid fa-circle-play"></i> Video</span>
+                <h3>Conoce nuestra carpa dormitorio</h3>
+                <p>Mira por dentro la REI Kingdom 6 en el campamento: tu espacio para descansar con total
+                    comodidad después de cada día de caminata en los Andes.</p>
+                <ul class="tent-video-feature__specs">
+                    <li><i class="fa-solid fa-mountain-sun"></i> Ventanas panorámicas</li>
+                    <li><i class="fa-solid fa-snowflake"></i> Paneles contra el frío</li>
+                    <li><i class="fa-solid fa-cloud-rain"></i> Cobertor para la lluvia</li>
+                </ul>
+            </div>
+        </div>
+
         {{-- Camas y Colchones --}}
         <h2 class="glamp-main-title mt-3">Camas y Colchones</h2>
         <hr class="glamp-divider">
@@ -319,8 +828,12 @@
             <div class="col-lg-7">
                 <div class="row g-3">
                     <div class="col-6">
-                        <img src="{{ asset('img/glamping/mattresses01.jpg') }}"
-                             alt="Cama con colchón en carpa dormitorio" class="img-glamping" loading="lazy">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/mattresses01.jpg',
+                            'alt' => 'Cama con colchón en carpa dormitorio',
+                            'class' => 'img-glamping',
+                            'sizes' => '(min-width: 992px) 340px, 50vw',
+                        ])
                     </div>
                     <div class="col-6">
                         <img src="{{ asset('img/glamping/bed-02.jpg') }}"
@@ -331,8 +844,12 @@
                              alt="Camas twin en carpa" class="img-glamping">
                     </div>
                     <div class="col-6">
-                        <img src="{{ asset('img/glamping/mattresses02.jpg') }}"
-                             alt="Colchones en carpa dormitorio" class="img-glamping" loading="lazy">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/mattresses02.jpg',
+                            'alt' => 'Colchones en carpa dormitorio',
+                            'class' => 'img-glamping',
+                            'sizes' => '(min-width: 992px) 340px, 50vw',
+                        ])
                     </div>
                 </div>
             </div>
@@ -359,7 +876,7 @@
                     lejos del hogar.
                 </p>
                 <p class="glamp-text mt-2">
-                    La lencería de cama que ofrecemos es de la mejor calidad, confeccionada en material
+                    La ropa de cama que ofrecemos es de la mejor calidad, confeccionada en material
                     hipoalergénico, garantizando la seguridad y confort de nuestros clientes.
                 </p>
                 <ul class="check-list mt-3">
@@ -373,8 +890,12 @@
             <div class="col-lg-7">
                 <div class="row g-3">
                     <div class="col-12">
-                        <img src="{{ asset('img/glamping/tiendas-de-dormir-glamping.webp') }}"
-                             alt="Cama con lencería hotelera dentro de la carpa" class="img-fluid rounded-3">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/accessories.jpg',
+                            'alt' => 'Cama con ropa de cama hotelera dentro de la carpa',
+                            'class' => 'img-fluid rounded-3',
+                            'sizes' => '(min-width: 992px) 700px, 100vw',
+                        ])
                     </div>
                 </div>
             </div>
@@ -383,7 +904,7 @@
         {{-- Calefacción + Bolsas de agua + Decoración --}}
         <div class="row g-4 mt-2">
             <div class="col-md-4">
-                <div class="card icon-card p-4">
+                <div class="card icon-card icon-card--media p-4">
                     <div class="icon-wrap"><i class="fas fa-fire"></i></div>
                     <p class="glamp-sub-title">Calefacción</p>
                     <p class="glamp-text small">
@@ -391,12 +912,15 @@
                         es muy segura y efectiva, brindando la calidez necesaria para disfrutar de nuestro sueño
                         y descanso.
                     </p>
-                    <img src="{{ asset('img/glamping/carpa-de-banio-3.webp') }}" alt="Calefactor catalítico"
-                         class="img-fluid mt-3 rounded-3">
+                    <div class="icon-card-media icon-card-media--video">
+                        <div class="icon-card-video">
+                            @include('partials.youtube', ['id' => '1tRMSRX11Rg', 'title' => 'Calefacción catalítica a gas dentro de una carpa de Pachatusantrek', 'play' => 'Reproducir video'])
+                        </div>
+                    </div>
                 </div>
             </div>
             <div class="col-md-4">
-                <div class="card icon-card p-4">
+                <div class="card icon-card icon-card--media p-4">
                     <div class="icon-wrap"><i class="fas fa-tint"></i></div>
                     <p class="glamp-sub-title">Bolsas con Agua Caliente</p>
                     <p class="glamp-text small">
@@ -404,12 +928,17 @@
                         con agua caliente para descansar mejor en una noche fría. Cuentan con tapas selladas y
                         protector de polar para evitar quemaduras.
                     </p>
-                    <img src="{{ asset('img/glamping/hot-water.jpg') }}" alt="Bolsas de agua caliente"
-                         class="img-fluid mt-3 rounded-3">
+                    <div class="icon-card-media">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/water-bags.jpg',
+                            'alt' => 'Bolsas de agua caliente con fundas tejidas sobre la cama',
+                            'sizes' => '(min-width: 1200px) 370px, (min-width: 768px) 33vw, 100vw',
+                        ])
+                    </div>
                 </div>
             </div>
             <div class="col-md-4">
-                <div class="card icon-card p-4">
+                <div class="card icon-card icon-card--media p-4">
                     <div class="icon-wrap"><i class="fas fa-home"></i></div>
                     <p class="glamp-sub-title">Decoración en Carpa Dormitorio</p>
                     <p class="glamp-text small">
@@ -417,8 +946,13 @@
                         alfombra, brindando calidez en este espacio. Ofrecemos pantuflas nuevas para cada cliente
                         e iluminación con lámparas solares.
                     </p>
-                    <img src="{{ asset('img/glamping/comedor-2.webp') }}" alt="Decoración interior de carpa"
-                         class="img-fluid mt-3 rounded-3">
+                    <div class="icon-card-media">
+                        @include('partials.picture', [
+                            'src' => 'img/glamping/tent-decoration.jpg',
+                            'alt' => 'Espejo, velas y flores decorando la carpa dormitorio',
+                            'sizes' => '(min-width: 1200px) 370px, (min-width: 768px) 33vw, 100vw',
+                        ])
+                    </div>
                 </div>
             </div>
         </div>
@@ -428,10 +962,10 @@
 {{-- ═══════════════════════════════════════════════════════════
      4. SERVICIO DE MASAJE
 ═══════════════════════════════════════════════════════════ --}}
-<section class="glamp-section glamp-section-alt">
+<section class="glamp-section glamp-section-alt" id="masajes">
     <div class="container">
         <div class="row align-items-center g-5">
-            <div class="col-lg-12 order-1 order-lg-2">
+            <div class="col-lg-6">
                 <h2 class="glamp-main-title">Servicio de Masaje</h2>
                 <hr class="glamp-divider">
                 <p class="glamp-text">
@@ -450,6 +984,136 @@
                     <li>Aceites esenciales y aromaterapia andina</li>
                 </ul>
             </div>
+            <div class="col-lg-6">
+                <div class="massage-shorts">
+                    <figure class="massage-short">
+                        <div class="massage-short__frame">
+                            @include('partials.youtube', [
+                                'id' => 'bqLd_t4Kf0Y',
+                                'title' => 'Carpa de masajes de Pachatusantrek en el campamento',
+                                'play' => 'Reproducir video',
+                            ])
+                        </div>
+                    </figure>
+                    <figure class="massage-short">
+                        <div class="massage-short__frame">
+                            @include('partials.youtube', [
+                                'id' => '1eBWYLB1AhI',
+                                'title' => 'Sesión de masaje después de un día de caminata',
+                                'play' => 'Reproducir video',
+                            ])
+                        </div>
+                    </figure>
+                </div>
+            </div>
+        </div>
+
+        {{-- Video destacado de masajes --}}
+        <div class="tent-video-feature mt-5">
+            <div class="tent-video-frame">
+                @include('partials.youtube', [
+                    'id' => 't2j5sKDEsxk',
+                    'title' => 'Servicio de masajes de Pachatusantrek en los Andes',
+                    'play' => 'Reproducir video',
+                ])
+            </div>
+            <div class="tent-video-feature__body">
+                <span class="tent-video-feature__eyebrow"><i class="fa-solid fa-circle-play"></i> Video</span>
+                <h3>El cierre perfecto de cada día de caminata</h3>
+                <p>Después de la ducha caliente, nuestra carpa de masajes te espera: un espacio cálido y tranquilo
+                    donde manos expertas ayudan a recuperar tus músculos para empezar el día siguiente con energía.</p>
+                <ul class="tent-video-feature__specs">
+                    <li><i class="fa-regular fa-clock"></i> Sesión de 30 minutos</li>
+                    <li><i class="fa-solid fa-shower"></i> Después de la ducha caliente</li>
+                    <li><i class="fa-solid fa-moon"></i> Todas las noches de campamento</li>
+                </ul>
+            </div>
+        </div>
+
+        {{-- Galería de masajes: las fotos se leen de public/img/glamping/masajes/masaje-01.jpg … masaje-10.jpg --}}
+        @php
+            $massageLayout = ['big', '', 'tall', '', 'wide', '', 'tall', '', '', ''];
+        @endphp
+        <div class="massage-gallery-head">
+            <h3>Momentos de relajación en el campamento</h3>
+            <p>Nuestro servicio de masajes en la ruta</p>
+        </div>
+        <div class="massage-collage">
+            @foreach ($massageLayout as $i => $size)
+                @php $n = $i + 1; $file = sprintf('img/glamping/masajes/masaje-%02d.jpg', $n); @endphp
+                <figure class="massage-collage__item {{ $size ? 'massage-collage__item--' . $size : '' }}">
+                    @if (file_exists(public_path($file)))
+                        @include('partials.picture', [
+                            'src' => $file,
+                            'alt' => "Servicio de masajes de Pachatusantrek, foto {$n}",
+                            'sizes' => $size === 'big' ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 768px) 25vw, 50vw',
+                        ])
+                    @else
+                        <div class="massage-collage__placeholder">
+                            <i class="fa-regular fa-image"></i>
+                            <span>Foto {{ sprintf('%02d', $i + 1) }}</span>
+                        </div>
+                    @endif
+                </figure>
+            @endforeach
+        </div>
+    </div>
+</section>
+
+{{-- ═══════════════════════════════════════════════════════════
+     SERVICIO DE SAUNA
+═══════════════════════════════════════════════════════════ --}}
+<section class="glamp-section sauna-section" id="sauna">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <h2 class="glamp-main-title">Servicio de Sauna</h2>
+                <hr class="glamp-divider">
+                <span class="sauna-note"><i class="fa-solid fa-route"></i> Solo en rutas alternas seleccionadas —
+                    consultar</span>
+                <p class="glamp-text mt-3">
+                    Pachatusantrek te regala un momento de bienestar en plena montaña: solo en rutas alternas
+                    seleccionadas (consultar), disfruta de nuestro exclusivo servicio de carpa sauna.
+                </p>
+                <p class="glamp-text mt-3">
+                    Después de una larga jornada de caminata entre paisajes andinos, déjate consentir: una ducha
+                    caliente que renueva tu energía, una sauna reconfortante rodeada de naturaleza y un masaje
+                    relajante que libera cada músculo. Y para cerrar el día, saborea una comida gourmet, fresca y
+                    preparada con cariño. ¡Vive la aventura y date un merecido descanso!
+                </p>
+                <ol class="sauna-ritual" aria-label="Tu tarde en el campamento">
+                    <li><i class="fa-solid fa-shower"></i><span>Ducha caliente</span></li>
+                    <li><i class="fa-solid fa-temperature-high"></i><span>Sauna</span></li>
+                    <li><i class="fa-solid fa-spa"></i><span>Masaje</span></li>
+                    <li><i class="fa-solid fa-utensils"></i><span>Comida gourmet</span></li>
+                </ol>
+            </div>
+            <div class="col-lg-7">
+                <div class="video-frame-wide">
+                    @include('partials.youtube', [
+                        'id' => 'pbeiDsnMkxo',
+                        'title' => 'Carpa sauna de Pachatusantrek en los Andes',
+                        'play' => 'Reproducir video',
+                        'wide' => true,
+                    ])
+                </div>
+            </div>
+        </div>
+
+        <div class="sauna-gallery">
+            @foreach ([
+                ['img/glamping/sauna-01.jpg', 'Carpa sauna en un campamento de Pachatusantrek'],
+                ['img/glamping/sauna-02.jpg', 'Entrada de la carpa sauna en medio de la naturaleza'],
+                ['img/glamping/sauna-03.jpg', 'Estufa con piedras calientes dentro de la carpa sauna'],
+            ] as [$saunaSrc, $saunaAlt])
+                <figure class="sauna-gallery__item">
+                    @include('partials.picture', [
+                        'src' => $saunaSrc,
+                        'alt' => $saunaAlt,
+                        'sizes' => '(min-width: 1200px) 420px, (min-width: 768px) 33vw, 78vw',
+                    ])
+                </figure>
+            @endforeach
         </div>
     </div>
 </section>

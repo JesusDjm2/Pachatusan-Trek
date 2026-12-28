@@ -1,0 +1,6 @@
+﻿Fotos del collage de masajes (Glamping EN y ES).
+Nombres: masaje-01.jpg ... masaje-10.jpg (JPG, idealmente 1200px de ancho).
+Posiciones: 01 grande (2x2), 03 y 07 verticales, 05 horizontal ancha, el resto cuadros normales.
+Cada foto aparece sola en la pagina en cuanto el archivo existe.
+Despues de copiarlas, generar las versiones livianas con:
+    php artisan images:optimize public/img/glamping/masajes
